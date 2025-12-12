@@ -1,0 +1,32 @@
+/* Цвет фона для секции контента */
+#main-content {
+    background-color: #999999;
+    padding: 20px;
+    margin-top: 20px;
+    /* Устанавливаем большую высоту для проверки прокрутки */
+    min-height: 1000px; 
+    color: black;
+}
+
+/* Стили для мобильного выпадающего меню */
+#collapsable-nav {
+    background-color: #f8f8f8;
+    border: none;
+    margin: 0;
+}
+
+/* Убираем отступы у списка в меню */
+#collapsable-nav ul {
+    margin: 0;
+}
+
+/* Линии разделения в меню для красоты (опционально) */
+#collapsable-nav li {
+    border-bottom: 1px solid #e7e7e7;
+}
+
+/* Заголовок страницы */
+h1 {
+    margin-bottom: 30px;
+    font-weight: bold;
+}
